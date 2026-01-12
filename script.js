@@ -1,0 +1,1 @@
+document.write("this webpage is example of external js");

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+h2{
+color:purple;
+text-align:center;
+}
+input{
+padding:8px;
+margin:5px;
+width:200px;
+}
+button{
+padding:8px 15px;
+background-color:pink;
+color:white;
+cursor:pointer;
+
+}
+button:hover{
+background-color:darkgreen;
+}
+#result{
+ margin-top:10px;
+ font-weight:bold;
+ color:blue;
+}
+
+</style>
+</head>
+<body>
+
+<h2>Simple JS Calculator</h2>
+
+
+<input type="number" id="num1" placeholder="Enter first number">
+<br> <br>
+<input type="number" id="num2" placeholder="Enter second number">
+<br> <br>
+<button type="button" onclick="add()">Add </button>
+
+<p id="result"></p>
+
+
+<script>
+  // Variables
+  let a = 100;         
+  var s = "sakshi";     
+  const b = 12;        
+
+  let total = a + b;
+
+  // Printing values
+  console.log(a);
+  console.log("total is = " + total);
+  console.log("name = " + s);
+
+  let color = "black";
+  let x = null;        
+  let y = false;       
+  console.log(y);
+
+  function add() {
+   let a=document.getElementById("num1").value;
+   let b=document.getElementById("num2").value;
+   
+   a=Number(a);
+   b=Number(b);
+   
+   let total=a+b;
+   
+   document.getElementById("result").innerHTML="Addition is :"+total;
+  }
+</script>
+
+</body>
+</html>
