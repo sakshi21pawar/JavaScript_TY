@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mouse Events Simple</title>
+  <style>
+    body {
+      text-align: center;
+      padding-top: 50px;
+    }
+    #msg {
+      margin-top: 20px;
+      font-weight: bold;
+      color: green;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #dblClickArea {
+      margin-top: 30px; 
+      padding: 50px; 
+      border: 2px solid black;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Mouse Events Example</h2>
+
+<button id="hoverBtn">Hover Over Me!</button>
+<p id="msg"></p>
+<div id="dblClickArea">Double Click Here!</div>
+
+<script>
+document.body.addEventListener("click", function() {
+  document.body.style.backgroundColor = "lightblue";
+});
+
+let button = document.getElementById("hoverBtn");
+let msg = document.getElementById("msg");
+
+button.addEventListener("mouseover", function() {
+  msg.innerText = "You moved your mouse over the button!";
+});
+
+button.addEventListener("mouseout", function() {
+  msg.innerText = "";
+});
+
+let dblClickArea = document.getElementById("dblClickArea");
+dblClickArea.addEventListener("dblclick", function() {
+  alert("Mouse was double clicked!");
+});
+</script>
+
+</body>
+</html>
