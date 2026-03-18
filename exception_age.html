@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age_elogiblity</title>
+
+    <style>
+         body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        text-align: center;
+        margin-top: 50px;
+    }
+      input {
+        padding: 8px;
+        margin: 10px;
+        width: 80%;
+    }
+
+    button {
+        padding: 8px 15px;
+        background-color: blue;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    </style>
+<script>
+ function checkAge(){
+    const age=document.getElementById("age").value;
+    const result=document.getElementById("result");
+
+    try{
+        if(age<18){
+            throw "Age must be 18 or above it!";
+        }
+        result.innerHTML="You are eligible.";
+        result.style.color="green";
+    }catch(error){
+     result.innerHTML="Error"+error;
+     result.style.color="red";
+    }
+
+ }
+</script>
+</head>
+<body>
+    <h2>Age Validity Checker</h2>
+    Enter Age:  <br>
+    <input type="number" name="" id="age">
+    <br>
+    <button onclick="checkAge()">Check</button>
+    <p id="result"></p>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exception Handling</title>
+    <script>
+        function divideNumbers(){
+            const num1 = document.getElementById("num1").value;
+            const num2 = document.getElementById("num2").value;
+            const result = document.getElementById("result");
+
+            try{
+                if(num2 == 0){
+                    throw "Denominator cannot be zero!";
+                }
+                const division = num1 / num2;
+                result.innerHTML = "Result: " + division;
+            }
+            catch(error){
+                result.innerHTML = "Error: " + error;
+            }
+            finally{
+                console.log("Division operation attempted.");
+            }
+        }
+    </script>
+</head>
+<body>
+    <h2>Division Using Exception Handling</h2>
+
+    Enter Numerator:
+    <input type="number" id="num1"><br><br>
+
+    Enter Denominator:
+    <input type="number" id="num2"><br><br>
+
+    <button onclick="divideNumbers()">Divide</button>
+
+    <p id="result"></p>
+</body>
+</html>

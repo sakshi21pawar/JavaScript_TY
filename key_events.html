@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Keyboard Events Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+            transition: background-color 0.3s;
+        }
+
+        #inputBox {
+            width: 300px;
+            height: 30px;
+            font-size: 16px;
+            padding: 5px;
+        }
+
+        #charCount {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Keyboard Events Demo</h2>
+
+    <input type="text" id="inputBox" placeholder="Type something..." 
+           onkeyup="countChars()" 
+           onkeydown="changeBackground()">
+
+    <p id="charCount">Characters typed: 0</p>
+
+    <script>
+
+        function countChars() {
+            const input = document.getElementById("inputBox").value;
+            document.getElementById("charCount").innerHTML = "Characters typed: " + input.length;
+        }
+
+       
+        function changeBackground() {
+            document.body.style.backgroundColor = "#ADD8E6"; 
+        }
+    </script>
+
+</body>
+</html>

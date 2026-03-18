@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+function checkUsername() {
+    const username = document.getElementById("username").value;
+    const output = document.getElementById("userResult");
+
+    try {
+        if (username.trim() === "") {
+            throw "Username cannot be empty!";
+        }
+        output.innerHTML = "Username accepted: " + username;
+    } catch (error) {
+        output.innerHTML = "Error: " + error;
+    }
+}
+</script>
+</head>
+<body>
+
+<h2>Username Validation</h2>
+Enter Username: <input type="text" id="username">
+<button onclick="checkUsername()">Submit</button>
+
+<p id="userResult"></p>
+
+</body>
+</html> 
